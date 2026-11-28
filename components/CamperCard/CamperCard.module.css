@@ -17,7 +17,7 @@
 .content {
   display: flex;
   flex-direction: column;
-  flex: 1;
+  width: 524px;
   min-width: 0;
 }
 
@@ -52,5 +52,4 @@
 
 .button {
   align-self: flex-start;
-  padding: 16px 40px;
 }

@@ -51,6 +51,7 @@ export default function CamperCard({ camper, isFirst }: CamperCardProps) {
           href={`/catalog/${id}`}
           target="_blank"
           rel="noopener noreferrer"
+          prefetch={false}
           className={`btn btn-primary ${css.button}`}
         >
           Show more

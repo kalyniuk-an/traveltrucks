@@ -13,7 +13,7 @@ export default function Header() {
   return (
     <header className={css.header}>
       <div className={`container ${css.inner}`}>
-        <Link href="/" className={css.logo}>
+        <Link href="/" className={css.logo} prefetch={false}>
           <Image src="/logo.svg" alt="TravelTrucks" width={136} height={16} loading="eager" />
         </Link>
 
@@ -24,6 +24,7 @@ export default function Header() {
                 href="/"
                 className={`${css.navLink} ${isHome ? css.active : ''}`}
                 aria-current={isHome ? 'page' : undefined}
+                prefetch={false}
               >
                 Home
               </Link>
@@ -33,6 +34,7 @@ export default function Header() {
                 href="/catalog"
                 className={`${css.navLink} ${isCatalog ? css.active : ''}`}
                 aria-current={isCatalog ? 'page' : undefined}
+                prefetch={false}
               >
                 Catalog
               </Link>
