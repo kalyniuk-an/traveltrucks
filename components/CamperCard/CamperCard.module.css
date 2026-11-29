@@ -2,7 +2,7 @@
   display: flex;
   gap: 24px;
   padding: 24px;
-  border-radius: 20px;
+  border-radius: 16px;
   background-color: var(--inputs);
 }
 

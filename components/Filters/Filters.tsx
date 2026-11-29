@@ -11,7 +11,7 @@ interface FiltersProps {
   options: FiltersResponse;
 }
 
-export default function Filters({options}: FiltersProps) {
+export default function Filters({ options }: FiltersProps) {
   const filters = useFiltersStore(state => state.filters);
   const setFilters = useFiltersStore(state => state.setFilters);
   const resetFilters = useFiltersStore(state => state.resetFilters);
@@ -51,7 +51,7 @@ export default function Filters({options}: FiltersProps) {
 
       <fieldset className={css.group}>
         <legend className={css.groupTitle}>Camper form</legend>
-        {options.forms.map((form) => (
+        {options.forms.map(form => (
           <label key={form} className={css.radio}>
             <input
               type="radio"
@@ -67,7 +67,7 @@ export default function Filters({options}: FiltersProps) {
 
       <fieldset className={css.group}>
         <legend className={css.groupTitle}>Engine</legend>
-        {options.engines.map((engine) => (
+        {options.engines.map(engine => (
           <label key={engine} className={css.radio}>
             <input
               type="radio"
@@ -83,7 +83,7 @@ export default function Filters({options}: FiltersProps) {
 
       <fieldset className={css.group}>
         <legend className={css.groupTitle}>Transmission</legend>
-        {options.transmissions.map((transmission) => (
+        {options.transmissions.map(transmission => (
           <label key={transmission} className={css.radio}>
             <input
               type="radio"

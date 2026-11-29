@@ -1,7 +1,7 @@
 import type { IconType } from 'react-icons';
 import css from './Badge.module.css';
 
-interface BadgeProps{
+interface BadgeProps {
   label: string;
   icon?: IconType;
 }

@@ -57,7 +57,8 @@ export default function Gallery({ images, alt }: GalleryProps) {
               fill
               sizes="136px"
               loading={index === 0 ? 'eager' : 'lazy'}
-              className={css.image} />
+              className={css.image}
+            />
           </SwiperSlide>
         ))}
       </Swiper>

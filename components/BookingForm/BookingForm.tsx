@@ -29,7 +29,7 @@ const bookingSchema = Yup.object({
   email: Yup.string().trim().email('Please enter your email.').required('Please enter your email.'),
 });
 
-export default function BookingForm({camperId}: BookingFormProps) {
+export default function BookingForm({ camperId }: BookingFormProps) {
   const handleSubmit = async (
     values: BookingFormValues,
     actions: FormikHelpers<BookingFormValues>

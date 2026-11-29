@@ -9,7 +9,7 @@ import Loader from '@/components/Loader/Loader';
 import css from './CampersList.module.css';
 
 export default function CampersList() {
-  const filters = useFiltersStore((state) => state.filters);
+  const filters = useFiltersStore(state => state.filters);
 
   const {
     data,
@@ -24,12 +24,12 @@ export default function CampersList() {
     queryKey: ['campers', filters],
     queryFn: ({ pageParam }) => fetchCampers(pageParam, filters),
     initialPageParam: 1,
-    getNextPageParam: (lastPage) =>
+    getNextPageParam: lastPage =>
       lastPage.page < lastPage.totalPages ? lastPage.page + 1 : undefined,
     placeholderData: keepPreviousData,
   });
 
-  const campers = data?.pages.flatMap((page) => page.campers) ?? [];
+  const campers = data?.pages.flatMap(page => page.campers) ?? [];
 
   if (isError) {
     return (
@@ -52,7 +52,7 @@ export default function CampersList() {
         <ul className={css.list}>
           {campers.map((camper, index) => (
             <li key={camper.id}>
-              <CamperCard camper={camper} isFirst={index===0} />
+              <CamperCard camper={camper} isFirst={index === 0} />
             </li>
           ))}
         </ul>

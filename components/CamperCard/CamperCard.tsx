@@ -17,7 +17,8 @@ export default function CamperCard({ camper, isFirst }: CamperCardProps) {
 
   return (
     <article className={css.card}>
-      <Image src={coverImage}
+      <Image
+        src={coverImage}
         alt={name}
         width={224}
         height={240}

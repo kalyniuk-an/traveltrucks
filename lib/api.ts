@@ -15,10 +15,7 @@ const api = axios.create({
 
 export const PER_PAGE = 4;
 
-export async function fetchCampers(
-  page: number,
-  filters: CamperFilters
-): Promise<CampersResponse> {
+export async function fetchCampers(page: number, filters: CamperFilters): Promise<CampersResponse> {
   const { data } = await api.get<CampersResponse>('/campers', {
     params: {
       page,

@@ -4,7 +4,6 @@ import Filters from '@/components/Filters/Filters';
 import { fetchFilters } from '@/lib/api';
 import css from './page.module.css';
 
-
 export const metadata: Metadata = {
   title: 'Catalog',
   description: 'Browse and filter campers by location, body type, engine and transmission.',
@@ -16,9 +15,9 @@ export default async function CatalogPage() {
   return (
     <section className={`container ${css.catalog}`}>
       <h1 className="visually-hidden">Campers catalog</h1>
-      <Filters options={ filterOption} />
+      <Filters options={filterOption} />
       <div className={css.list}>
-        <CampersList/>
+        <CampersList />
       </div>
     </section>
   );

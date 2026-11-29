@@ -1,18 +1,18 @@
-.star{
+.star {
   display: flex;
   gap: 4px;
 }
 
 .filled,
-.empty{
+.empty {
   width: 16px;
   height: 16px;
 }
 
-.filled{
+.filled {
   color: var(--rating);
 }
 
-.empty{
+.empty {
   color: var(--gray-light);
 }

@@ -1,9 +1,9 @@
-export function formatLocation(location: string): string{
+export function formatLocation(location: string): string {
   return location.split(', ').reverse().join(', ');
 }
 
 export function getLabel(options: { label: string; value: string }[], value: string): string {
-  return options.find((option) => option.value === value)?.label ?? value;
+  return options.find(option => option.value === value)?.label ?? value;
 }
 
 export function formatUnit(value: string): string {
@@ -13,6 +13,6 @@ export function formatUnit(value: string): string {
 export function formatLabel(value: string): string {
   return value
     .split('_')
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+    .map(word => word.charAt(0).toUpperCase() + word.slice(1))
     .join(' ');
 }

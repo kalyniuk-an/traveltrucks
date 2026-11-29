@@ -3,15 +3,7 @@ export type CamperEngine = 'diesel' | 'petrol' | 'hybrid' | 'electric';
 export type CamperTransmission = 'automatic' | 'manual';
 
 export type CamperAmenity =
-  | 'ac'
-  | 'bathroom'
-  | 'kitchen'
-  | 'tv'
-  | 'radio'
-  | 'refrigerator'
-  | 'microwave'
-  | 'gas'
-  | 'water';
+  'ac' | 'bathroom' | 'kitchen' | 'tv' | 'radio' | 'refrigerator' | 'microwave' | 'gas' | 'water';
 
 // CamperListItemDto
 export interface CamperListItem {

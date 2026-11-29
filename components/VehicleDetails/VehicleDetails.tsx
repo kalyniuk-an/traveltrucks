@@ -12,7 +12,7 @@ export default function VehicleDetails({ features, details }: VehicleDetailsProp
       <h2 className={css.title}>Vehicle details</h2>
 
       <ul className={css.badges}>
-        {features.map((feature) => (
+        {features.map(feature => (
           <li key={feature}>
             <Badge label={feature} />
           </li>
