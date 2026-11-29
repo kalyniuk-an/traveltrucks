@@ -30,10 +30,17 @@ const getCamper = cache(async (camperId: string) => {
 export async function generateMetadata({ params }: CamperPageProps): Promise<Metadata> {
   const { camperId } = await params;
   const camper = await getCamper(camperId);
+  const cover = camper.gallery[0]?.original;
 
   return {
     title: camper.name,
     description: camper.description,
+    openGraph: {
+      title: `${camper.name} | TravelTrucks`,
+      description: camper.description,
+      url: `/catalog/${camperId}`,
+      images: cover ? [{ url: cover, alt: camper.name }] : undefined,
+    },
   };
 }
 
@@ -45,7 +52,7 @@ export default async function CamperPage({ params }: CamperPageProps) {
   const features = [
     formatLabel(camper.transmission),
     formatLabel(camper.engine),
-    ...camper.amenities.map((amenity) => getLabel(AMENITIES, amenity)),
+    ...camper.amenities.map(amenity => getLabel(AMENITIES, amenity)),
     formatLabel(camper.form),
   ];
 
@@ -86,7 +93,7 @@ export default async function CamperPage({ params }: CamperPageProps) {
         <div className={css.bottomGrid}>
           {reviews.length > 0 ? (
             <ul className={css.reviews}>
-              {reviews.map((review) => (
+              {reviews.map(review => (
                 <li key={review.id}>
                   <ReviewItem
                     name={review.reviewer_name}

@@ -13,12 +13,30 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://traveltrucks-virid.vercel.app'),
   title: {
     default: 'TravelTrucks — camper rental',
     template: '%s | TravelTrucks',
   },
   description:
     'TravelTrucks is a camper rental service. Find the perfect campervan for your trip: filter by location, body type, engine and transmission.',
+  openGraph: {
+    type: 'website',
+    siteName: 'TravelTrucks',
+    locale: 'en_US',
+    url: '/',
+    images: [
+      {
+        url: '/hero.jpg',
+        width: 1200,
+        height: 630,
+        alt: 'TravelTrucks — Campers of your dreams',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+  },
 };
 
 interface RootLayoutProps {
